@@ -360,6 +360,153 @@
         "id": "APCar6",
         "apid": 122412
       }
+    ],
+    "breakables": [
+      {
+        "name": "(LVL 1) CRATE - Behind Blue House 1",
+        "id": "L1Z1 - 0",
+        "apid": 1
+      },
+      {
+        "name": "(LVL 1) CRATE - Behind Blue House 2",
+        "id": "L1Z1 - 1",
+        "apid": 2
+      },
+      {
+        "name": "(LVL 1) CRATE - Flander's Backyard 2",
+        "id": "L1Z1 - 2",
+        "apid": 3
+      },
+      {
+        "name": "(LVL 1) CRATE - Flander's Backyard 1",
+        "id": "L1Z1 - 3",
+        "apid": 4
+      },
+      {
+        "name": "(LVL 1) CRATE - Wiggum's Backyard 2",
+        "id": "L1Z1 - 4",
+        "apid": 5
+      },
+      {
+        "name": "(LVL 1) CRATE - Wiggum's Backyard 1",
+        "id": "L1Z1 - 5",
+        "apid": 6
+      },
+      {
+        "name": "(LVL 1) CRATE - Top of Kwik-E-Mart",
+        "id": "L1Z2 - 0",
+        "apid": 7
+      },
+      {
+        "name": "(LVL 1) VENDING MACHINE - In Front of Springfield Gasoline",
+        "id": "L1Z2 - 3",
+        "apid": 8
+      },
+      {
+        "name": "(LVL 1) VENDING MACHINE - In Front of Kwik-E-Mart",
+        "id": "L1Z2 - 4",
+        "apid": 9
+      },
+      {
+        "name": "(LVL 1) VENDING MACHINE - Near Krusty Burger by Fire Truck",
+        "id": "L1Z2 - 5",
+        "apid": 10
+      },
+      {
+        "name": "(LVL 1) CRATE - Krusty Burger Parking Lot",
+        "id": "L1R2 - 0",
+        "apid": 11
+      },
+      {
+        "name": "(LVL 1) CRATE - Church Parking Lot",
+        "id": "L1R2 - 1",
+        "apid": 12
+      },
+      {
+        "name": "(LVL 1) CRATE - Elementary School Backyard Near Steps",
+        "id": "L1Z3 - 0",
+        "apid": 13
+      },
+      {
+        "name": "(LVL 1) CRATE - On Top of the School 1",
+        "id": "L1Z3 - 1",
+        "apid": 14
+      },
+      {
+        "name": "(LVL 1) CRATE - On Top of the School 2",
+        "id": "L1Z3 - 2",
+        "apid": 15
+      },
+      {
+        "name": "(LVL 1) CRATE - Right Side of Bridge",
+        "id": "L1Z3 - 3",
+        "apid": 16
+      },
+      {
+        "name": "(LVL 1) VENDING MACHINE - Near Grocery Store",
+        "id": "L1Z3 - 4",
+        "apid": 17
+      },
+      {
+        "name": "(LVL 1) CRATE - In Front of Garage Doors Near the Gas Station",
+        "id": "L1R3 - 0",
+        "apid": 18
+      },
+      {
+        "name": "(LVL 1) CRATE - In Front of Garage Doors in the Gas Station",
+        "id": "L1R3 - 1",
+        "apid": 19
+      },
+      {
+        "name": "(LVL 1) CRATE - In Front of Burns Mansion 1",
+        "id": "L1R4B - 0",
+        "apid": 20
+      },
+      {
+        "name": "(LVL 1) CRATE - In Front of Burns Mansion 2",
+        "id": "L1R4B - 1",
+        "apid": 21
+      },
+      {
+        "name": "(LVL 1) VENDING MACHINE - Next to Phone Booth",
+        "id": "L1Z6 - 1",
+        "apid": 22
+      },
+      {
+        "name": "(LVL 1) VENDING MACHINE - Side of Homer's Workstation",
+        "id": "L1Z6 - 2",
+        "apid": 23
+      },
+      {
+        "name": "(LVL 1) CRATE - Behind Cletus's House",
+        "id": "L1Z7 - 0",
+        "apid": 24
+      },
+      {
+        "name": "(LVL 1) VENDING MACHINE - In Front of Garage Doors in Gas Station",
+        "id": "L1R7 - 0",
+        "apid": 25
+      },
+      {
+        "name": "(LVL 1) VENDING MACHINE - Krusty's Burger Parking Lot",
+        "id": "L1R7 - 1",
+        "apid": 26
+      },
+      {
+        "name": "(LVL 1) CRATE - Krusty's Burger Parking Lot 1",
+        "id": "L1R7 - 4",
+        "apid": 27
+      },
+      {
+        "name": "(LVL 1) CRATE - Krusty's Burger Parking Lot 2",
+        "id": "L1R7 - 5",
+        "apid": 28
+      },
+      {
+        "name": "(LVL 1) CRATE - White Square Next to Vending Machine",
+        "id": "L1R7 - 6",
+        "apid": 29
+      },
     ]
   },
   "level2": {
@@ -703,6 +850,133 @@
         "id": "APCar12",
         "apid": 122456
       }
+    ],
+    "breakables": [
+      {
+        "name": "(LVL 2) VENDING MACHINE - Hosptial Entrance",
+        "id": "L2Z1 - 1",
+        "apid": 30
+      },
+      {
+        "name": "(LVL 2) CRATE - Inside the Gazebo",
+        "id": "L2Z1 - 2",
+        "apid": 31
+      },
+      {
+        "name": "(LVL 2) CRATE - In Front of the County Court House",
+        "id": "L2Z1 - 3",
+        "apid": 32
+      },
+      {
+        "name": "(LVL 2) CRATE - Springfield Town Hall Stairs Stadium Side",
+        "id": "L2Z1 - 4",
+        "apid": 33
+      },
+      {
+        "name": "(LVL 2) CRATE - Springfield Town Hall Stairs Statue Side",
+        "id": "L2Z1 - 5",
+        "apid": 34
+      },
+      {
+        "name": "(LVL 2) CRATE - Hospital Front Yard 1",
+        "id": "L2Z1 - 6",
+        "apid": 35
+      },
+      {
+        "name": "(LVL 2) CRATE - Hospital Front Yard 2",
+        "id": "L2Z1 - 7",
+        "apid": 36
+      },
+      {
+        "name": "(LVL 2) VENDING MACHINE - Krusty Burger Parking Lot",
+        "id": "L2R1 - 0",
+        "apid": 37
+      },
+      {
+        "name": "(LVL 2) CRATE - Construction Site Top",
+        "id": "L2R1 - 1",
+        "apid": 38
+      },
+      {
+        "name": "(LVL 2) CRATE - Legitimate Businessman's Social Club",
+        "id": "L2Z2 - 2",
+        "apid": 39
+      },
+      {
+        "name": "(LVL 2) CRATE - On Top of King Toot's Music Store",
+        "id": "L2Z2 - 3",
+        "apid": 40
+      },
+      {
+        "name": "(LVL 2) CRATE - Legitimate Businessman's Social Club Roof",
+        "id": "L2Z2 - 4",
+        "apid": 41
+      },
+      {
+        "name": "(LVL 2) CRATE - Glen's Grocery Roof",
+        "id": "L2Z2 - 5",
+        "apid": 42
+      },
+      {
+        "name": "(LVL 2) CRATE - Top of the Stationary Train",
+        "id": "L2R2 - 1",
+        "apid": 43
+      },
+      {
+        "name": "(LVL 2) VENDING MACHINE - Between Stationary Train and Phone Booth",
+        "id": "L2R2 - 0",
+        "apid": 44
+      },
+      {
+        "name": "(LVL 2) VENDING MACHINE - In Front of the Try-N-Save",
+        "id": "L2Z3 - 0",
+        "apid": 45
+      },
+      {
+        "name": "(LVL 2) CRATE - Near the Nuclear Missile",
+        "id": "L2Z3 - 2",
+        "apid": 46
+      },
+      {
+        "name": "(LVL 2) CRATE - Top of the Monorail Station 1",
+        "id": "L2Z4 - 5",
+        "apid": 47
+      },
+      {
+        "name": "(LVL 2) CRATE - Top of the Monorail Station 2",
+        "id": "L2Z4 - 6",
+        "apid": 48
+      },
+      {
+        "name": "(LVL 2) VENDING MACHINE - Sit-N-Rotate",
+        "id": "L2Z4 - 11",
+        "apid": 49
+      },
+      {
+        "name": "(LVL 2) VENDING MACHINE - Near the Monorail Station Entrance",
+        "id": "L2Z4 - 12",
+        "apid": 50
+      },
+      {
+        "name": "(LVL 2) VENDING MACHINE - Near Krusty Burger",
+        "id": "L2Z4 - 13",
+        "apid": 51
+      },
+      {
+        "name": "(LVL 2) VENDING MACHINE - Bank's Parking Lot",
+        "id": "L2Z4 - 14",
+        "apid": 52
+      },
+      {
+        "name": "(LVL 2) VENDING MACHINE - Stadium Entrance 1",
+        "id": "L2R4 - 0",
+        "apid": 53
+      },
+      {
+        "name": "(LVL 2) VENDING MACHINE - Stadium Entrance 2",
+        "id": "L2R4 - 1",
+        "apid": 54
+      }
     ]
   },
   "level3": {
@@ -1045,6 +1319,133 @@
         "name": "(LVL 3) Shop Check 6",
         "id": "APCar18",
         "apid": 122462
+      }
+    ],
+    "breakables": [
+      {
+        "name": "(LVL 3) VENDING MACHINE - In Front of Wall E.Weasel's",
+        "id": "L3Z1 - 0",
+        "apid": 55
+      },
+      {
+        "name": "(LVL 3) VENDING MACHINE - Next to Noiseland Arcade",
+        "id": "L3Z1 - 1",
+        "apid": 56
+      },
+      {
+        "name": "(LVL 3) VENDING MACHINE - Krusty Burger",
+        "id": "L3Z1 - 2",
+        "apid": 57
+      },
+      {
+        "name": "(LVL 3) CRATE - Top of the Book Store Next to the Android's Dungeon",
+        "id": "L3Z1 - 3",
+        "apid": 58
+      },
+      {
+        "name": "(LVL 3) VENDING MACHINE - By Gas Station Garage Doors",
+        "id": "L3R1 - 0",
+        "apid": 59
+      },
+      {
+        "name": "(LVL 3) VENDING MACHINE - Next to Krusty Burger",
+        "id": "L3Z2 - 0",
+        "apid": 60
+      },
+      {
+        "name": "(LVL 3) CRATE - Near Beached Boat 1",
+        "id": "L3Z3 - 2",
+        "apid": 61
+      },
+      {
+        "name": "(LVL 3) CRATE - Near Beached Boat 2",
+        "id": "L3Z3 - 3",
+        "apid": 62
+      },
+      {
+        "name": "(LVL 3) CRATE - On C-Spanker 1",
+        "id": "L3R3 - 0",
+        "apid": 63
+      },
+      {
+        "name": "(LVL 3) CRATE - Near Gil",
+        "id": "L3R3 - 1",
+        "apid": 64
+      },
+      {
+        "name": "(LVL 3) CRATE - On the C-Spanker 2",
+        "id": "L3R3 - 2",
+        "apid": 65
+      },
+      {
+        "name": "(LVL 3) VENDING MACHINE - Front Entrance of KrustyLu Studios",
+        "id": "L3Z4 - 4",
+        "apid": 66
+      },
+      {
+        "name": "(LVL 3) VENDING MACHINE - KrustyLu Studio Set 1",
+        "id": "L3Z4 - 5",
+        "apid": 67
+      },
+      {
+        "name": "(LVL 3) VENDING MACHINE - KrustyLu Studio Set 2",
+        "id": "L3Z4 - 6",
+        "apid": 68
+      },
+      {
+        "name": "(LVL 3) CRATE - Behind KrustyLu Studio Set",
+        "id": "L3Z4 - 7",
+        "apid": 69
+      },
+      {
+        "name": "(LVL 3) CRATE - KrustyLu Studio Set 3",
+        "id": "L3Z4 - 8",
+        "apid": 70
+      },
+      {
+        "name": "(LVL 3) CRATE - KrustyLu Studio Set 4",
+        "id": "L3Z4 - 9",
+        "apid": 71
+      },
+      {
+        "name": "(LVL 3) CRATE - KrustyLu Studio Set 5",
+        "id": "L3Z4 - 10",
+        "apid": 72
+      },
+      {
+        "name": "(LVL 3) CRATE - KrustyLu Studio Set 6",
+        "id": "L3Z4 - 11",
+        "apid": 73
+      },
+      {
+        "name": "(LVL 3) CRATE - Smartline News Studio",
+        "id": "L3Z4 - 12",
+        "apid": 74
+      },
+      {
+        "name": "(LVL 3) CRATE - Springfield News Studio",
+        "id": "L3Z4 - 13",
+        "apid": 75
+      },
+      {
+        "name": "(LVL 3) CRATE - Observatory",
+        "id": "L3Z5 - 0",
+        "apid": 76
+      },
+      {
+        "name": "(LVL 3) CRATE - Kamp Krusty",
+        "id": "L3Z5 - 1",
+        "apid": 77
+      },
+      {
+        "name": "(LVL 3) VENDING MACHINE - Motel Entrance",
+        "id": "L3Z5 - 2",
+        "apid": 78
+      },
+      {
+        "name": "(LVL 3) CRATE - Dam Exit",
+        "id": "L3R5 - 0",
+        "apid": 79
       }
     ]
   },
@@ -1409,6 +1810,138 @@
         "id": "APCar24",
         "apid": 122548
       }
+    ],
+    "breakables": [
+      {
+        "name": "(LVL 4) CRATE - Behind Blue House 1",
+        "id": "L4Z1 - 0",
+        "apid": 80
+      },
+      {
+        "name": "(LVL 4) CRATE - Behind Blue House 2",
+        "id": "L4Z1 - 1",
+        "apid": 81
+      },
+      {
+        "name": "(LVL 4) CRATE - Flander's Backyard 1",
+        "id": "L4Z1 - 2",
+        "apid": 82
+      },
+      {
+        "name": "(LVL 4) CRATE - Flander's Backyard 2",
+        "id": "L4Z1 - 3",
+        "apid": 83
+      },
+      {
+        "name": "(LVL 4) CRATE - Wiggum's Backyard 1",
+        "id": "L4Z1 - 4",
+        "apid": 84
+      },
+      {
+        "name": "(LVL 4) CRATE - Wiggum's Backyard 2",
+        "id": "L4Z1 - 5",
+        "apid": 85
+      },
+      {
+        "name": "(LVL 4) VENDING MACHINE - Side of the Gas Station",
+        "id": "L4Z2 - 2",
+        "apid": 86
+      },
+      {
+        "name": "(LVL 4) VENDING MACHINE - Front of Kwik-E-Mart",
+        "id": "L4Z2 - 3",
+        "apid": 87
+      },
+      {
+        "name": "(LVL 4) VENDING MACHINE - Behind Krusty Burger near Fire Truck",
+        "id": "L4Z2 - 4",
+        "apid": 88
+      },
+      {
+        "name": "(LVL 4) CRATE - Top of the Gas Station",
+        "id": "L4Z2 - 5",
+        "apid": 89
+      },
+      {
+        "name": "(LVL 4) CRATE - Krusty Burger Parking Lot",
+        "id": "L4R2 - 0",
+        "apid": 90
+      },
+      {
+        "name": "(LVL 4) CRATE - Church Parking Lot",
+        "id": "L4R2 - 1",
+        "apid": 91
+      },
+      {
+        "name": "(LVL 4) CRATE - Back Steps of the School",
+        "id": "L4Z3 - 0",
+        "apid": 92
+      },
+      {
+        "name": "(LVL 4) CRATE - Top of the School 1",
+        "id": "L4Z3 - 1",
+        "apid": 93
+      },
+      {
+        "name": "(LVL 4) CRATE - Top of the School 2",
+        "id": "L4Z3 - 2",
+        "apid": 94
+      },
+      {
+        "name": "(LVL 4) CRATE - Near Bridge",
+        "id": "L4Z3 - 3",
+        "apid": 95
+      },
+      {
+        "name": "(LVL 4) CRATE - Front of the Grocery Store",
+        "id": "L4Z3 - 4",
+        "apid": 96
+      },
+      {
+        "name": "(LVL 4) CRATE - Rocket Car",
+        "id": "L4R3 - 0",
+        "apid": 97
+      },
+      {
+        "name": "(LVL 4) CRATE - Garage Near Gas Station Jump",
+        "id": "L4R3 - 1",
+        "apid": 98
+      },
+      {
+        "name": "(LVL 4) CRATE - Mansion's Roof near Mayor Billboard",
+        "id": "L4R3 - 2",
+        "apid": 99
+      },
+      {
+        "name": "(LVL 4) CRATE - Exit of Burns Mansion",
+        "id": "L4R4B - 0",
+        "apid": 100
+      },
+      {
+        "name": "(LVL 4) VENDING MACHINE - Next to Nuclear Plant Phone Booth",
+        "id": "L4Z6 - 0",
+        "apid": 101
+      },
+      {
+        "name": "(LVL 4) VENDING MACHINE - Near Homer's Workstation",
+        "id": "L4Z6 - 1",
+        "apid": 102
+      },
+      {
+        "name": "(LVL 4) CRATE - Krusty Burger Parking Lot Near Bridge 1",
+        "id": "L4R7 - 0",
+        "apid": 103
+      },
+      {
+        "name": "(LVL 4) CRATE - Krusty Burger Parking Lot Near Bridge 2",
+        "id": "L4R7 - 1",
+        "apid": 104
+      },
+      {
+        "name": "(LVL 4) VENDING MACHINE - Front of the Gas Station",
+        "id": "L4R7 - 2",
+        "apid": 105
+      }
     ]
   },
   "level5": {
@@ -1726,6 +2259,128 @@
         "name": "(LVL 5) Shop Check 6",
         "id": "APCar30",
         "apid": 122586
+      }
+    ],
+    "breakables": [
+      {
+        "name": "(LVL 5) CRATE - Top of Monorail 1",
+        "id": "L5Z4 - 0",
+        "apid": 106
+      },
+      {
+        "name": "(LVL 5) CRATE - Top of Monorail 2",
+        "id": "L5Z4 - 1",
+        "apid": 107
+      },
+      {
+        "name": "(LVL 5) VENDING MACHINE - Sit-N-Rotate Room",
+        "id": "L5Z4 - 10",
+        "apid": 108
+      },
+      {
+        "name": "(LVL 5) VENDING MACHINE - Front Entrance of the Monorail",
+        "id": "L5Z4 - 11",
+        "apid": 109
+      },
+      {
+        "name": "(LVL 5) VENDING MACHINE - Krusty Burger Entrance",
+        "id": "L5Z4 - 12",
+        "apid": 110
+      },
+      {
+        "name": "(LVL 5) VENDING MACHINE - Bank Parking Lot",
+        "id": "L5Z4 - 13",
+        "apid": 111
+      },
+      {
+        "name": "(LVL 5) VENDING MACHINE - Front of the Stadium 1",
+        "id": "L5R4 - 0",
+        "apid": 112
+      },
+      {
+        "name": "(LVL 5) VENDING MACHINE - Front of the Stadium 2",
+        "id": "L5R4 - 1",
+        "apid": 113
+      },
+      {
+        "name": "(LVL 5) CRATE - In Front of the County Court House",
+        "id": "L5Z1 - 0",
+        "apid": 114
+      },
+      {
+        "name": "(LVL 5) CRATE - Springfield Town Hall Stairs Stadium Side",
+        "id": "L5Z1 - 1",
+        "apid": 115
+      },
+      {
+        "name": "(LVL 5) CRATE - Springfield Town Hall Stairs Statue Side",
+        "id": "L5Z1 - 2",
+        "apid": 116
+      },
+      {
+        "name": "(LVL 5) CRATE - Hospital Front Yard 1",
+        "id": "L5Z1 - 3",
+        "apid": 117
+      },
+      {
+        "name": "(LVL 5) CRATE - Hospital Front Yard 2",
+        "id": "L5Z1 - 4",
+        "apid": 118
+      },
+      {
+        "name": "(LVL 5) VENDING MACHINE - Hospital Entrance",
+        "id": "L5Z1 - 5",
+        "apid": 119
+      },
+      {
+        "name": "(LVL 5) VENDING MACHINE - Krusty Burger Parking Lot",
+        "id": "L5Z1 - 6",
+        "apid": 120
+      },
+      {
+        "name": "(LVL 5) CRATE - Construction Site Top",
+        "id": "L5R1 - 0",
+        "apid": 121
+      },
+      {
+        "name": "(LVL 5) CRATE - Legitimate Businessman's Social Club",
+        "id": "L5R1 - 1",
+        "apid": 122
+      },
+      {
+        "name": "(LVL 5) CRATE - On Top of King Toot's Music Store",
+        "id": "L5Z2 - 0",
+        "apid": 123
+      },
+      {
+        "name": "(LVL 2) CRATE - Legitimate Businessman's Social Club Roof",
+        "id": "L5Z2 - 1",
+        "apid": 124
+      },
+      {
+        "name": "(LVL 5) CRATE - Glen's Grocery Roof",
+        "id": "L5Z2 - 2",
+        "apid": 125
+      },
+      {
+        "name": "(LVL 5) CRATE - Top of the Stationary Train",
+        "id": "L5Z2 - 3",
+        "apid": 126
+      },
+      {
+        "name": "(LVL 5) VENDING MACHINE - Between Stationary Train and Truckasaurus Sign",
+        "id": "L5R2 - 0",
+        "apid": 127
+      },
+      {
+        "name": "(LVL 5) VENDING MACHINE - Try-N-Save",
+        "id": "L5R2 - 1",
+        "apid": 128
+      },
+      {
+        "name": "(LVL 5) CRATE - Near the Nuclear Bomb",
+        "id": "L5Z3 - 1",
+        "apid": 129
       }
     ]
   },
@@ -2069,6 +2724,138 @@
         "name": "(LVL 6) Shop Check 6",
         "id": "APCar36",
         "apid": 122589
+      }
+    ],
+    "breakables": [
+      {
+        "name": "(LVL 6) CRATE - Top of the Book Store Next to the Android's Dungeon",
+        "id": "L6Z1 - 0",
+        "apid": 130
+      },
+      {
+        "name": "(LVL 6) VENDING MACHINE - In Front of Wall E.Weasel's",
+        "id": "L6Z1 - 1",
+        "apid": 131
+      },
+      {
+        "name": "(LVL 6) VENDING MACHINE - Next to Noiseland Arcade",
+        "id": "L6Z1 - 2",
+        "apid": 132
+      },
+      {
+        "name": "(LVL 6) VENDING MACHINE - Krusty Burger",
+        "id": "L6Z1 - 3",
+        "apid": 133
+      },
+      {
+        "name": "(LVL 6) VENDING MACHINE - By Gas Station Garage Doors",
+        "id": "L6R1 - 0",
+        "apid": 134
+      },
+      {
+        "name": "(LVL 6) VENDING MACHINE - Back of Mr. Burns Casino",
+        "id": "L6R2 - 0",
+        "apid": 135
+      },
+      {
+        "name": "(LVL 6) VENDING MACHINE - Front of Mr. Burns Casino",
+        "id": "L6R2 - 1",
+        "apid": 136
+      },
+      {
+        "name": "(LVL 6) CRATE - Near Beached Boat 1",
+        "id": "L6Z3 - 0",
+        "apid": 137
+      },
+      {
+        "name": "(LVL 6) CRATE - Near Beached Boat 2",
+        "id": "L6Z3 - 1",
+        "apid": 138
+      },
+      {
+        "name": "(LVL 6) CRATE - On C-Spanker 1",
+        "id": "L6R3 - 1",
+        "apid": 139
+      },
+      {
+        "name": "(LVL 6) CRATE - Near Gil",
+        "id": "L6R3 - 2",
+        "apid": 140
+      },
+      {
+        "name": "(LVL 6) CRATE - On C-Spanker 2",
+        "id": "L6R3 - 3",
+        "apid": 141
+      },
+      {
+        "name": "(LVL 6) VENDING MACHINE - Front Entrance of KrustyLu Studios",
+        "id": "L6Z4 - 0",
+        "apid": 142
+      },
+      {
+        "name": "(LVL 6) VENDING MACHINE - KrustyLu Studio Set 1",
+        "id": "L6Z4 - 1",
+        "apid": 143
+      },
+      {
+        "name": "(LVL 6) VENDING MACHINE - KrustyLu Studio Set 2",
+        "id": "L6Z4 - 2",
+        "apid": 144
+      },
+      {
+        "name": "(LVL 6) CRATE - Behind KrustyLu Studio Set",
+        "id": "L6Z4 - 7",
+        "apid": 145
+      },
+      {
+        "name": "(LVL 6) CRATE - KrustyLu Studio Set 3",
+        "id": "L6Z4 - 8",
+        "apid": 146
+      },
+      {
+        "name": "(LVL 6) CRATE - KrustyLu Studio Set 4",
+        "id": "L6Z4 - 9",
+        "apid": 147
+      },
+      {
+        "name": "(LVL 6) CRATE - KrustyLu Studio Set 5",
+        "id": "L6Z4 - 10",
+        "apid": 148
+      },
+      {
+        "name": "(LVL 6) CRATE - KrustyLu Studio Set 6",
+        "id": "L6Z4 - 11",
+        "apid": 149
+      },
+      {
+        "name": "(LVL 6) CRATE - Smartline News Studio",
+        "id": "L6Z4 - 12",
+        "apid": 150
+      },
+      {
+        "name": "(LVL 6) CRATE - Springfield News Studio",
+        "id": "L6Z4 - 13",
+        "apid": 151
+      },
+      {
+        "name": "(LVL 6) CRATE - Observatory",
+        "id": "L6Z5 - 0",
+        "apid": 152
+      },
+      {
+        "name": "(LVL 6) CRATE - Krusty Kamp",
+        "id": "L6Z5 - 1",
+        "apid": 153
+      },
+      {
+        "name": "(LVL 6) VENDING MACHINE - Motel Entrance",
+        "id": "L6Z5 - 2",
+        "apid": 154
+      },
+      {
+        "name": "(LVL 6) CRATE - Dam Exit",
+        "id": "L6R5 - 0",
+        "apid": 155
       }
     ]
   },
@@ -2432,6 +3219,148 @@
         "name": "(LVL 7) Shop Check 6",
         "id": "APCar42",
         "apid": 122633
+      }
+    ],
+    "breakables": [
+      {
+        "name": "(LVL 7) CRATE -  Behind Blue House 1",
+        "id": "L7Z1 - 0",
+        "apid": 156
+      },
+      {
+        "name": "(LVL 7) CRATE -  Behind Blue House 2",
+        "id": "L7Z1 - 1",
+        "apid": 157
+      },
+      {
+        "name": "(LVL 7) CRATE - Flander's Backyard 1",
+        "id": "L7Z1 - 2",
+        "apid": 158
+      },
+      {
+        "name": "(LVL 7) CRATE - Flander's Backyard 2",
+        "id": "L7Z1 - 3",
+        "apid": 159
+      },
+      {
+        "name": "(LVL 7) CRATE - Ralph's Backyard 1",
+        "id": "L7Z1 - 4",
+        "apid": 160
+      },
+      {
+        "name": "(LVL 7) CRATE - Ralph's Backyard 2",
+        "id": "L7Z1 - 5",
+        "apid": 161
+      },
+      {
+        "name": "(LVL 7) VENDING MACHINE - In Front of Springfield Gasoline",
+        "id": "L7Z2 - 0",
+        "apid": 162
+      },
+      {
+        "name": "(LVL 7) VENDING MACHINE - In Front of Spook-E-Mart",
+        "id": "L7Z2 - 1",
+        "apid": 163
+      },
+      {
+        "name": "(LVL 7) VENDING MACHINE - Behind Krusty Burger near Fire Truck",
+        "id": "L7Z2 - 2",
+        "apid": 164
+      },
+      {
+        "name": "(LVL 7) CRATE - Top of the Gas Station 1",
+        "id": "L7Z2 - 3",
+        "apid": 165
+      },
+      {
+        "name": "(LVL 7) CRATE - Top of the Gas Station 2",
+        "id": "L7Z2 - 4",
+        "apid": 166
+      },
+      {
+        "name": "(LVL 7) CRATE - Top of the Gas Station 3",
+        "id": "L7Z2 - 5",
+        "apid": 167
+      },
+      {
+        "name": "(LVL 7) CRATE - Krusty Burger Parking Lot",
+        "id": "L7R2 - 0",
+        "apid": 168
+      },
+      {
+        "name": "(LVL 7) CRATE - Church parking lot",
+        "id": "L7R2 - 1",
+        "apid": 169
+      },
+      {
+        "name": "(LVL 7) VENDING MACHINE - Front of the Grocery Store",
+        "id": "L7Z3 - 0",
+        "apid": 170
+      },
+      {
+        "name": "(LVL 7) CRATE - Top of School 1",
+        "id": "L7Z3 - 3",
+        "apid": 171
+      },
+      {
+        "name": "(LVL 7) CRATE - Top of School 2",
+        "id": "L7Z3 - 4",
+        "apid": 172
+      },
+      {
+        "name": "(LVL 7) CRATE - Top of School 3",
+        "id": "L7Z3 - 5",
+        "apid": 173
+      },
+      {
+        "name": "(LVL 7) CRATE - Broken Bridge Near 636 Sign",
+        "id": "L7Z3 - 6",
+        "apid": 174
+      },
+      {
+        "name": "(LVL 7) CRATE - Krusty Burger Parking Lot Next to Bridge 1",
+        "id": "L7R7 - 0",
+        "apid": 175
+      },
+      {
+        "name": "(LVL 7) VENDING MACHINE - Gas Station Near Garage Doors",
+        "id": "L7R7 - 1",
+        "apid": 176
+      },
+      {
+        "name": "(LVL 7) VENDING MACHINE - Krusty Burger Parking Lot Next to Bridge 2",
+        "id": "L7R7 - 2",
+        "apid": 177
+      },
+      {
+        "name": "(LVL 7) VENDING MACHINE - Inside of the Power Plant Wreckage 1",
+        "id": "L7Z6 - 0",
+        "apid": 178
+      },
+      {
+        "name": "(LVL 7) VENDING MACHINE - Inside of the Power Plant Wreckage 2",
+        "id": "L7Z6 - 1",
+        "apid": 179
+      },
+      {
+        "name": "(LVL 7) VENDING MACHINE - Inside of the Power Plant Wreckage 3",
+        "id": "L7Z6 - 2",
+        "apid": 180
+      },
+      {
+        "name": "(LVL 7) VENDING MACHINE - Inside of the Power Plant Wreckage 4",
+        "id": "L7Z6 - 3",
+        "apid": 181
+      },
+      {
+        "name": "(LVL 7) VENDING MACHINE - Inside of the Power Plant Wreckage 5",
+        "id": "L7Z6 - 4",
+        "apid": 182
+      },
+      {
+        "name": "(LVL 7) VENDING MACHINE - Inside of the Power Plant Wreckage 6",
+        "id": "L7Z6 - 5",
+        "apid": 183
       }
     ]
   }

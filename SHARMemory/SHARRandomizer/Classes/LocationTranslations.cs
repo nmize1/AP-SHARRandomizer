@@ -26,6 +26,7 @@ public class LocationTranslations
         public List<ltCard> cards { get; set; }
         public List<ltGag> gags { get; set; }
         public List<ltShop> shops { get; set; }
+        public List<ltBreakables> breakables { get; set; }
     }
 
     public class ltMission
@@ -46,6 +47,13 @@ public class LocationTranslations
 
     public class ltWasp
     {
+        public string name { get; set; }
+        public string id { get; set; }
+        public long apid { get; set; }
+    }
+
+    public class ltBreakables
+    { 
         public string name { get; set; }
         public string id { get; set; }
         public long apid { get; set; }
@@ -104,7 +112,8 @@ public class LocationTranslations
             { "wasp", l => l.wasps },
             { "card", l => l.cards },
             { "gag", l => l.gags },
-            { "shop", l => l.shops }
+            { "shop", l => l.shops },
+            { "breakables", l => l.breakables }
         };
 
         if (!typeSelectors.TryGetValue(type.ToLower(), out var selector))

@@ -1078,9 +1078,7 @@ namespace SHARRandomizer
                 case 6: character = "Homer"; break;
             }
 
-            if ((!checkeredflag && UnlockedLevels.Contains($"Level {level + 1}"))
-                || (checkeredflag && moves.Contains($"{character} Checkered Flag")))
-                unlocked = true;
+            unlocked = checkeredflag ? moves.Contains($"{character} Checkered Flag") : UnlockedLevels.Contains($"Level {level + 1}");
 
             foreach (var bonusMissionInfo in missionManager.BonusMissions)
             {
@@ -1503,17 +1501,10 @@ namespace SHARRandomizer
                             continue;
 
                         var locator = gag?.Locator;
-                        if ((!gagfinder && !UnlockedLevels.Contains($"Level {level + 1}"))
-                            || (gagfinder && !moves.Contains($"{character} Gagfinder")))
-                        {
-                            if (locator != null)
-                                locator.Flags = Locator.LocatorFlags.None;
-                        }
-                        else
-                        {
-                            if (locator != null)
-                                locator.Flags = Locator.LocatorFlags.Active;
-                        }
+                        bool unlocked = gagfinder ? moves.Contains($"{character} Gagfinder") : UnlockedLevels.Contains($"Level {level + 1}");
+
+                        if (locator != null)
+                            locator.Flags = unlocked ? Locator.LocatorFlags.Active : Locator.LocatorFlags.None;
                     }
                 }
             }
@@ -1691,6 +1682,10 @@ namespace SHARRandomizer
         {
             Common.WriteLog($"Destroyed object: {e.Sector} - {e.Index}", "Watcher_PersistentObjectDestroyed");
             long location = lt.getAPID($"{e.Sector} - {e.Index}", "wasp");
+
+            if (location == -1)
+                location = lt.getAPID($"{e.Sector} - {e.Index}", "breakables");
+
             await SendLocation(location, sender);
             /*if (location != -1)
             {
